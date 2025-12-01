@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Strong Password Practices</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header>
+        <h1>Strong Password Practices</h1>
+        <nav>
+            <button onclick="showHome()">Home</button>
+            <button onclick="showLessons()">Lessons</button>
+            <button onclick="showDashboard()">Dashboard</button>
+            <button onclick="showGame()">Game</button> 
+        </nav>
+    </header>
+
+    <main id="content"></main>
+
+    <!-- QUIZ MODAL (hidden by default) -->
+    <div id="quiz-modal" class="hidden"></div>
+
+    <div id="score-animation" style="pointer-events:none;"></div>
+
+    <script src="lessons.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
